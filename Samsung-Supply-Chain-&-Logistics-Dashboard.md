@@ -2,6 +2,8 @@
 
 Welcome to the official Wiki for the **End-to-End Logistics Analytics: Samsung Data Model** project. This documentation provides an in-depth look at the data architecture, table structures, and analytical logic driving the dashboard.
 
+![Dashboard Glimpse](https://github.com/RajayJain/End-to-End-Logistics-Analytics-Samsung-Data-Model/blob/ebf87093b6e5a87c450a59a3b192935b653243a6/Images/Screenshot%202026-07-24%20103431.png)
+
 ## 📑 Table of Contents
 1. [System Architecture & ETL](#1-system-architecture--etl)
 2. [Data Dictionary (Star Schema)](#2-data-dictionary-star-schema)
